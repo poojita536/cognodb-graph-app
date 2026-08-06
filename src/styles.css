@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f5f7fb;
+  color: #132238;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eef4ff 0%, #f7f9fc 100%);
+}
+
+.shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #4d6ef0;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+h1, h2, h3 {
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: #5a6a82;
+  max-width: 560px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(19, 34, 56, 0.08);
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d7e0ee;
+  border-radius: 12px;
+  margin: 10px 0 12px;
+  box-sizing: border-box;
+}
+
+button.primary {
+  border: none;
+  background: linear-gradient(135deg, #4d6ef0 0%, #2e60d8 100%);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.loading {
+  color: #4b5f78;
+}
+
+.error {
+  color: #c43d3d;
+}
+
+.result ul {
+  padding-left: 18px;
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

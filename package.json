@@ -1,0 +1,23 @@
+{
+  "name": "cognodb-graph-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-all.js",
+    "dev:frontend": "vite",
+    "dev:server": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seed": "node scripts/seed.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "neo4j-driver": "^5.14.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

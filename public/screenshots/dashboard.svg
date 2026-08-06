@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#f5f7fb"/>
+  <rect x="60" y="60" width="1080" height="580" rx="24" fill="white"/>
+  <rect x="100" y="110" width="320" height="140" rx="20" fill="#eef4ff"/>
+  <rect x="460" y="110" width="620" height="260" rx="20" fill="#f7f9fc"/>
+  <rect x="100" y="290" width="980" height="280" rx="20" fill="#ffffff" stroke="#dce7f5"/>
+  <text x="120" y="155" font-size="24" fill="#132238" font-family="Segoe UI, sans-serif">Community Connections Explorer</text>
+  <text x="120" y="190" font-size="16" fill="#5a6a82" font-family="Segoe UI, sans-serif">Neighborhoods, services, and routes</text>
+  <text x="480" y="150" font-size="20" fill="#132238" font-family="Segoe UI, sans-serif">Graph insight panel</text>
+  <circle cx="520" cy="220" r="14" fill="#4d6ef0"/>
+  <circle cx="620" cy="220" r="14" fill="#4d6ef0"/>
+  <circle cx="720" cy="220" r="14" fill="#2e60d8"/>
+  <line x1="534" y1="220" x2="606" y2="220" stroke="#4d6ef0" stroke-width="4"/>
+  <line x1="634" y1="220" x2="706" y2="220" stroke="#4d6ef0" stroke-width="4"/>
+  <text x="120" y="360" font-size="20" fill="#132238" font-family="Segoe UI, sans-serif">Explore a place to see related communities and services</text>
+</svg>
